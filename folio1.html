@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" type="text/css" href="folio1.css"/>
+    <script src="folio1.js" defer></script>
+    <meta name = "viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+</head>
+    <body>
+        <header>
+            <img src="images/valorant.logo.png" alt="">
+
+            <ul class="nav">
+                <li><a href="#game_info_section">ゲーム紹介</a></li>
+                <li><a href="#game_character">キャラクター</a></li>
+                <li><a href="">マップ</a></li>
+                <li><a href="">企業情報</a></li>
+            </ul>
+        </header>
+        <main>
+            <div class="slideshow_container">
+                <img id="slideshow" src="images/valorant main.png" alt="">
+
+                <button id="downloadbtn" class="download_pc">
+                    Download
+                </button>
+            </div>
+
+            <section class="game_info_section" id="game_info_section">
+                <h2 class="title hidden">ゲーム紹介</h2>
+                <div class="game_content hidden">
+                    <img src="images/valorant_weapon.png" alt="">
+                    <p class="game_info_text">VALORANTは、Riot Gamesが開発した5対5の戦略型FPSゲームで
+                        <br>正確なエイムとチームワーク、そして各キャラクターの持つアビリティを
+                        <br>駆使した戦術が勝敗を左右する戦略型タクティカルシューターです。
+                    </p>
+                </div>
+            </section>
+
+            <section class="game_character" id="game_character">
+                <h2 class="character_title hidden">キャラクター</h2>
+                <div class="character_image hidden">
+                    <button class="arrow_characterback" id="arrow_characterback">&#10094;</button>
+
+                    <div class="character_image_container">
+                        <img id="character_slide" src="images/VALORANT_Jett_Dark.png" alt="">
+                        <p class="character_text" id="character_text">デュエリスト：正面の打ち合いに優れたアビリティを持った自己完結型アタッカーエージェント</p>
+                    </div>
+                    
+                    <button class="arrow_characternext" id="arrow_characternext">&#10095;</button>
+                </div>
+            </section>
+
+            <section class="map" id="map">
+                <h2 class="map_title hidden">マップ</h2>
+                <div class="map_image hidden">
+                    <div class="map_image_container">
+                        <img id="map_slide" src="images/acent1.avif" alt="">
+                        <p class="map_text" id="map_text"></p>
+                    </div>
+
+                    <div class="map_subcontainer" id="map_subcontainer"></div>
+                </div>
+            </section>
+
+            
+        </main>
+    </body>
+</html>
